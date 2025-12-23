@@ -1,16 +1,18 @@
-# newscan_todo_app
+# تطبيق نيوسكان لإدارة المهام
+## مركز نيوسكان التشخيصي - صنعاء
 
-A new Flutter project.
+### 📱 وصف التطبيق
+تطبيق Flutter متقدم لإدارة المهام مع نظام تنبيهات متكامل.
 
-## Getting Started
+### ✨ الميزات الرئيسية
+- ✅ إدارة المهام مع الأولويات (عالية، متوسطة، منخفضة)
+- ✅ نظام تنبيهات يرن عند موعد المهمة
+- ✅ واجهة مستخدم باللغة العربية كاملة
+- ✅ الوضع الداكن/الفاتح
+- ✅ إحصائيات وتحليلات
+- ✅ اختيار نغمة التنبيه من نظام الجهاز
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🚀 التشغيل
+```bash
+flutter pub get
+flutter run
